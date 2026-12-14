@@ -1,0 +1,13 @@
+# 凭证（含密钥，绝不提交）
+.env
+
+# 运行时生成的数据/日志
+*.log
+amount_history.json
+etf_universe.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
